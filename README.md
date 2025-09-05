@@ -9,3 +9,5 @@
 
 Мы запускаем регистрацию на бетатестирование. Пожалуйста, напишите свои контакты на адрес [NeuroStartUp@nsu.io](mailto:NeuroStartUp@nsu.io).
 
+✌️😎👍
+![GrandpaAbeExitGIF](https://github.com/user-attachments/assets/5aea0928-ad57-430a-9252-bbc4cf1ece26)
